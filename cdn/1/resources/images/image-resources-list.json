@@ -1,0 +1,72 @@
+{
+  "1707849827012": {
+    "originalName": "Experto_Banner.png",
+    "fileName": "1707849827012.png",
+    "size": 1750965,
+    "url": "${appResourceUrl}/images/widget_1/1707849827012.png",
+    "created": 1707849827012,
+    "resourcesPrefix": "images/widget_1",
+    "referedIds": [],
+    "originId": "1707849827012",
+    "fileFormat": "image/png",
+    "isUseCompress": false,
+    "originalWidth": 2023,
+    "originalHeight": 1137
+  },
+  "1707851060467": {
+    "originalName": "ExperienceBuilder_icon.png",
+    "fileName": "1707851060467.png",
+    "size": 15681,
+    "url": "${appResourceUrl}/images/widget_5/1707851060467.png",
+    "created": 1707851060467,
+    "resourcesPrefix": "images/widget_5",
+    "referedIds": [],
+    "originId": "1707851060467",
+    "fileFormat": "image/png",
+    "isUseCompress": false,
+    "originalWidth": 220,
+    "originalHeight": 220
+  },
+  "1707851278905": {
+    "originalName": "Captura de pantalla 2024-02-13 200634.png",
+    "fileName": "1707851278905.png",
+    "size": 81243,
+    "url": "${appResourceUrl}/images/widget_6/1707851278905.png",
+    "created": 1707851278905,
+    "resourcesPrefix": "images/widget_6",
+    "referedIds": [],
+    "originId": "1707851278905",
+    "fileFormat": "image/png",
+    "isUseCompress": false,
+    "originalWidth": 491,
+    "originalHeight": 1133
+  },
+  "1707852139635": {
+    "originalName": "esquina_img_experto.png",
+    "fileName": "1707852139635.png",
+    "size": 148338,
+    "url": "${appResourceUrl}/images/widget_6/1707852139635.png",
+    "created": 1707852139635,
+    "resourcesPrefix": "images/widget_6",
+    "referedIds": [],
+    "originId": "1707852139635",
+    "fileFormat": "image/png",
+    "isUseCompress": false,
+    "originalWidth": 417,
+    "originalHeight": 461
+  },
+  "1707852677621": {
+    "originalName": "esri_logo.jpg",
+    "fileName": "1707852677621.jpg",
+    "size": 1306,
+    "url": "${appResourceUrl}/images/widget_31/1707852677621.jpg",
+    "created": 1707852677621,
+    "resourcesPrefix": "images/widget_31",
+    "referedIds": [],
+    "originId": "1707852677621",
+    "fileFormat": "image/jpeg",
+    "isUseCompress": false,
+    "originalWidth": 66,
+    "originalHeight": 36
+  }
+}

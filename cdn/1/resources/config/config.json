@@ -1,0 +1,5450 @@
+{
+  "pages": {
+    "page_0": {
+      "id": "page_0",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "layout": {
+        "LARGE": "layout_0"
+      },
+      "isDefault": true,
+      "isVisible": true,
+      "label": "Inicio",
+      "header": false,
+      "bodyBackgroundColor": "#ffffff"
+    },
+    "page_3": {
+      "id": "page_3",
+      "type": "LINK",
+      "label": "Portal Formación",
+      "linkUrl": "https://desarrollogis.esri.es/",
+      "isVisible": true,
+      "openTarget": "_blank"
+    },
+    "page_4": {
+      "id": "page_4",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "layout": {
+        "LARGE": "layout_6"
+      },
+      "isDefault": false,
+      "isVisible": true,
+      "label": "Alumnos",
+      "header": false,
+      "bodyBackgroundColor": "#ffffff"
+    },
+    "page_5": {
+      "id": "page_5",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "layout": {
+        "LARGE": "layout_9"
+      },
+      "isDefault": false,
+      "isVisible": true,
+      "label": "Aplicaciones",
+      "header": false,
+      "bodyBackgroundColor": "#ffffff"
+    },
+    "page_6": {
+      "id": "page_6",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "layout": {
+        "LARGE": "layout_12"
+      },
+      "isDefault": false,
+      "isVisible": true,
+      "label": "Estadísticas",
+      "header": false,
+      "bodyBackgroundColor": "#ffffff"
+    }
+  },
+  "layouts": {
+    "layout_0": {
+      "type": "FIXED",
+      "content": {
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_3",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "2"
+      ]
+    },
+    "layout_1": {
+      "content": {},
+      "type": "FIXED",
+      "setting": {
+        "lockDescendants": true
+      }
+    },
+    "layout_4": {
+      "content": {
+        "4": {
+          "type": "WIDGET",
+          "widgetId": "widget_4",
+          "bbox": {
+            "left": "36.0%",
+            "right": "15.00px",
+            "top": "80.00px",
+            "bottom": "80.9%",
+            "width": "210px",
+            "height": "70px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "5": {
+          "type": "WIDGET",
+          "widgetId": "widget_5",
+          "bbox": {
+            "left": "60.00px",
+            "right": "64.7%",
+            "top": "65.00px",
+            "bottom": "80.2%",
+            "width": "60px",
+            "height": "94px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "6": {
+          "type": "WIDGET",
+          "widgetId": "widget_2",
+          "bbox": {
+            "left": "70.00px",
+            "right": "30.00px",
+            "top": "180.00px",
+            "bottom": "17.9%",
+            "width": "100%",
+            "height": "59.30%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": true,
+              "height": "AUTO",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "8": {
+          "type": "WIDGET",
+          "widgetId": "widget_26",
+          "bbox": {
+            "left": "16.00px",
+            "bottom": "20.00px",
+            "width": "22px",
+            "height": "100%",
+            "right": "314px",
+            "top": "20.00px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "9": {
+          "type": "WIDGET",
+          "widgetId": "widget_6",
+          "bbox": {
+            "left": "0.00%",
+            "right": "39.3%",
+            "top": "60.4%",
+            "bottom": "0%",
+            "width": "100.00%",
+            "height": "32.2%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": true,
+              "bottom": false,
+              "height": "AUTO"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "10": {
+          "type": "WIDGET",
+          "widgetId": "widget_27",
+          "bbox": {
+            "right": "20.00px",
+            "bottom": "0.0%",
+            "width": "100%",
+            "height": "50px",
+            "left": "20.00px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": true,
+              "bottom": false,
+              "width": "STRETCH"
+            },
+            "hCenter": false
+          }
+        },
+        "11": {
+          "type": "WIDGET",
+          "widgetId": "widget_28",
+          "bbox": {
+            "left": "90.4%",
+            "right": "15.00px",
+            "top": "20.00px",
+            "bottom": "20.00px",
+            "width": "22px",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH"
+            },
+            "vCenter": false
+          }
+        },
+        "12": {
+          "type": "WIDGET",
+          "widgetId": "widget_29",
+          "bbox": {
+            "left": "150.00px",
+            "right": "20.00px",
+            "top": "0%",
+            "bottom": "34.5%",
+            "width": "100%",
+            "height": "50px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": true,
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "13": {
+          "type": "WIDGET",
+          "widgetId": "widget_30",
+          "bbox": {
+            "left": "20.00px",
+            "right": "280.00px",
+            "top": "0%",
+            "bottom": "91.4%",
+            "width": "100%",
+            "height": "50px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": true,
+              "width": "STRETCH"
+            },
+            "hCenter": false,
+            "vCenter": false
+          }
+        },
+        "14": {
+          "type": "WIDGET",
+          "widgetId": "widget_31",
+          "bbox": {
+            "left": "72px",
+            "right": "58.3%",
+            "top": "0.0%",
+            "bottom": "93.5%",
+            "width": "74px",
+            "height": "52px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Primero",
+      "order": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "10",
+        "9",
+        "11",
+        "12",
+        "13",
+        "14"
+      ]
+    },
+    "layout_5": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_1",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            }
+          }
+        },
+        "3": {
+          "type": "WIDGET",
+          "widgetId": "widget_70",
+          "bbox": {
+            "left": "50%",
+            "right": "20.00px",
+            "top": "50%",
+            "bottom": "15.3%",
+            "width": "75.00%",
+            "height": "70.00%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": true,
+              "left": false,
+              "top": false,
+              "bottom": true,
+              "height": "CUSTOM",
+              "width": "CUSTOM"
+            },
+            "vCenter": true,
+            "hCenter": true
+          }
+        },
+        "4": {
+          "type": "WIDGET",
+          "widgetId": "widget_95",
+          "bbox": {
+            "left": "33.6%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "51.1%",
+            "width": "27.00%",
+            "height": "47.9%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": true,
+              "height": "AUTO"
+            },
+            "vCenter": false,
+            "hCenter": false,
+            "style": {
+              "transform": {
+                "rotate": 180
+              }
+            }
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Segundo",
+      "order": [
+        "0",
+        "3",
+        "4"
+      ]
+    },
+    "layout_6": {
+      "type": "FIXED",
+      "content": {
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_32",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "2"
+      ]
+    },
+    "layout_7": {
+      "content": {
+        "4": {
+          "type": "WIDGET",
+          "widgetId": "widget_33",
+          "bbox": {
+            "left": "36.0%",
+            "right": "15.00px",
+            "top": "80.00px",
+            "bottom": "80.9%",
+            "width": "210px",
+            "height": "70px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "5": {
+          "type": "WIDGET",
+          "widgetId": "widget_34",
+          "bbox": {
+            "left": "60.00px",
+            "right": "64.7%",
+            "top": "65.00px",
+            "bottom": "80.2%",
+            "width": "60px",
+            "height": "94px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "6": {
+          "type": "WIDGET",
+          "widgetId": "widget_35",
+          "bbox": {
+            "left": "70.00px",
+            "right": "30.00px",
+            "top": "180.00px",
+            "bottom": "17.9%",
+            "width": "100%",
+            "height": "59.30%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": true,
+              "height": "AUTO",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "8": {
+          "type": "WIDGET",
+          "widgetId": "widget_36",
+          "bbox": {
+            "left": "16.00px",
+            "bottom": "20.00px",
+            "width": "22px",
+            "height": "100%",
+            "right": "314px",
+            "top": "20.00px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "9": {
+          "type": "WIDGET",
+          "widgetId": "widget_37",
+          "bbox": {
+            "left": "0.00%",
+            "right": "39.3%",
+            "top": "60.4%",
+            "bottom": "0%",
+            "width": "100.00%",
+            "height": "32.2%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": true,
+              "bottom": false,
+              "height": "AUTO"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "10": {
+          "type": "WIDGET",
+          "widgetId": "widget_38",
+          "bbox": {
+            "right": "20.00px",
+            "bottom": "0.0%",
+            "width": "100%",
+            "height": "50px",
+            "left": "20.00px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": true,
+              "bottom": false,
+              "width": "STRETCH"
+            },
+            "hCenter": false
+          }
+        },
+        "11": {
+          "type": "WIDGET",
+          "widgetId": "widget_39",
+          "bbox": {
+            "left": "90.4%",
+            "right": "15.00px",
+            "top": "20.00px",
+            "bottom": "20.00px",
+            "width": "22px",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH"
+            },
+            "vCenter": false
+          }
+        },
+        "12": {
+          "type": "WIDGET",
+          "widgetId": "widget_40",
+          "bbox": {
+            "left": "150.00px",
+            "right": "20.00px",
+            "top": "0%",
+            "bottom": "34.5%",
+            "width": "100%",
+            "height": "50px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": true,
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "13": {
+          "type": "WIDGET",
+          "widgetId": "widget_41",
+          "bbox": {
+            "left": "20.00px",
+            "right": "280.00px",
+            "top": "0%",
+            "bottom": "91.4%",
+            "width": "100%",
+            "height": "50px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": true,
+              "width": "STRETCH"
+            },
+            "hCenter": false,
+            "vCenter": false
+          }
+        },
+        "14": {
+          "type": "WIDGET",
+          "widgetId": "widget_42",
+          "bbox": {
+            "left": "72px",
+            "right": "58.3%",
+            "top": "0.0%",
+            "bottom": "93.5%",
+            "width": "74px",
+            "height": "52px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Primero",
+      "order": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "10",
+        "9",
+        "11",
+        "12",
+        "13",
+        "14"
+      ]
+    },
+    "layout_8": {
+      "content": {
+        "4": {
+          "type": "WIDGET",
+          "widgetId": "widget_96",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Segundo",
+      "order": [
+        "4"
+      ]
+    },
+    "layout_9": {
+      "type": "FIXED",
+      "content": {
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_44",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "2"
+      ]
+    },
+    "layout_10": {
+      "content": {
+        "4": {
+          "type": "WIDGET",
+          "widgetId": "widget_45",
+          "bbox": {
+            "left": "36.0%",
+            "right": "15.00px",
+            "top": "80.00px",
+            "bottom": "80.9%",
+            "width": "210px",
+            "height": "70px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "5": {
+          "type": "WIDGET",
+          "widgetId": "widget_46",
+          "bbox": {
+            "left": "60.00px",
+            "right": "64.7%",
+            "top": "65.00px",
+            "bottom": "80.2%",
+            "width": "60px",
+            "height": "94px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "6": {
+          "type": "WIDGET",
+          "widgetId": "widget_47",
+          "bbox": {
+            "left": "70.00px",
+            "right": "30.00px",
+            "top": "180.00px",
+            "bottom": "17.9%",
+            "width": "100%",
+            "height": "59.30%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": true,
+              "height": "AUTO",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "8": {
+          "type": "WIDGET",
+          "widgetId": "widget_48",
+          "bbox": {
+            "left": "16.00px",
+            "bottom": "20.00px",
+            "width": "22px",
+            "height": "100%",
+            "right": "314px",
+            "top": "20.00px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "9": {
+          "type": "WIDGET",
+          "widgetId": "widget_49",
+          "bbox": {
+            "left": "0.00%",
+            "right": "39.3%",
+            "top": "60.4%",
+            "bottom": "0%",
+            "width": "100.00%",
+            "height": "32.2%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": true,
+              "bottom": false,
+              "height": "AUTO"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "10": {
+          "type": "WIDGET",
+          "widgetId": "widget_50",
+          "bbox": {
+            "right": "20.00px",
+            "bottom": "0.0%",
+            "width": "100%",
+            "height": "50px",
+            "left": "20.00px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": true,
+              "bottom": false,
+              "width": "STRETCH"
+            },
+            "hCenter": false
+          }
+        },
+        "11": {
+          "type": "WIDGET",
+          "widgetId": "widget_51",
+          "bbox": {
+            "left": "90.4%",
+            "right": "15.00px",
+            "top": "20.00px",
+            "bottom": "20.00px",
+            "width": "22px",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH"
+            },
+            "vCenter": false
+          }
+        },
+        "12": {
+          "type": "WIDGET",
+          "widgetId": "widget_52",
+          "bbox": {
+            "left": "150.00px",
+            "right": "20.00px",
+            "top": "0%",
+            "bottom": "34.5%",
+            "width": "100%",
+            "height": "50px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": true,
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "13": {
+          "type": "WIDGET",
+          "widgetId": "widget_53",
+          "bbox": {
+            "left": "20.00px",
+            "right": "280.00px",
+            "top": "0%",
+            "bottom": "91.4%",
+            "width": "100%",
+            "height": "50px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": true,
+              "width": "STRETCH"
+            },
+            "hCenter": false,
+            "vCenter": false
+          }
+        },
+        "14": {
+          "type": "WIDGET",
+          "widgetId": "widget_54",
+          "bbox": {
+            "left": "72px",
+            "right": "58.3%",
+            "top": "0.0%",
+            "bottom": "93.5%",
+            "width": "74px",
+            "height": "52px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Primero",
+      "order": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "10",
+        "9",
+        "11",
+        "12",
+        "13",
+        "14"
+      ]
+    },
+    "layout_11": {
+      "content": {
+        "10": {
+          "type": "WIDGET",
+          "widgetId": "widget_90",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Segundo",
+      "order": [
+        "10"
+      ]
+    },
+    "layout_12": {
+      "type": "FIXED",
+      "content": {
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_56",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "2"
+      ]
+    },
+    "layout_13": {
+      "content": {
+        "4": {
+          "type": "WIDGET",
+          "widgetId": "widget_57",
+          "bbox": {
+            "left": "36.0%",
+            "right": "15.00px",
+            "top": "80.00px",
+            "bottom": "80.9%",
+            "width": "210px",
+            "height": "70px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "5": {
+          "type": "WIDGET",
+          "widgetId": "widget_58",
+          "bbox": {
+            "left": "60.00px",
+            "right": "64.7%",
+            "top": "65.00px",
+            "bottom": "80.2%",
+            "width": "60px",
+            "height": "94px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "6": {
+          "type": "WIDGET",
+          "widgetId": "widget_59",
+          "bbox": {
+            "left": "70.00px",
+            "right": "30.00px",
+            "top": "180.00px",
+            "bottom": "17.9%",
+            "width": "100%",
+            "height": "59.30%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": true,
+              "height": "AUTO",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "8": {
+          "type": "WIDGET",
+          "widgetId": "widget_60",
+          "bbox": {
+            "left": "16.00px",
+            "bottom": "20.00px",
+            "width": "22px",
+            "height": "100%",
+            "right": "314px",
+            "top": "20.00px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "9": {
+          "type": "WIDGET",
+          "widgetId": "widget_61",
+          "bbox": {
+            "left": "0.00%",
+            "right": "39.3%",
+            "top": "60.4%",
+            "bottom": "0%",
+            "width": "100.00%",
+            "height": "32.2%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": true,
+              "bottom": false,
+              "height": "AUTO"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "10": {
+          "type": "WIDGET",
+          "widgetId": "widget_62",
+          "bbox": {
+            "right": "20.00px",
+            "bottom": "0.0%",
+            "width": "100%",
+            "height": "50px",
+            "left": "20.00px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": true,
+              "bottom": false,
+              "width": "STRETCH"
+            },
+            "hCenter": false
+          }
+        },
+        "11": {
+          "type": "WIDGET",
+          "widgetId": "widget_63",
+          "bbox": {
+            "left": "90.4%",
+            "right": "15.00px",
+            "top": "20.00px",
+            "bottom": "20.00px",
+            "width": "22px",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH"
+            },
+            "vCenter": false
+          }
+        },
+        "12": {
+          "type": "WIDGET",
+          "widgetId": "widget_64",
+          "bbox": {
+            "left": "150.00px",
+            "right": "20.00px",
+            "top": "0%",
+            "bottom": "34.5%",
+            "width": "100%",
+            "height": "50px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": true,
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "13": {
+          "type": "WIDGET",
+          "widgetId": "widget_65",
+          "bbox": {
+            "left": "20.00px",
+            "right": "280.00px",
+            "top": "0%",
+            "bottom": "91.4%",
+            "width": "100%",
+            "height": "50px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": true,
+              "width": "STRETCH"
+            },
+            "hCenter": false,
+            "vCenter": false
+          }
+        },
+        "14": {
+          "type": "WIDGET",
+          "widgetId": "widget_66",
+          "bbox": {
+            "left": "72px",
+            "right": "58.3%",
+            "top": "0.0%",
+            "bottom": "93.5%",
+            "width": "74px",
+            "height": "52px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Primero",
+      "order": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "10",
+        "9",
+        "11",
+        "12",
+        "13",
+        "14"
+      ]
+    },
+    "layout_14": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_67",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            }
+          }
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_93",
+          "bbox": {
+            "left": "50.00px",
+            "right": "50.00px",
+            "top": "50.00px",
+            "bottom": "50.00px",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Segundo",
+      "order": [
+        "0",
+        "1"
+      ]
+    },
+    "layout_15": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_68",
+          "setting": {
+            "autoProps": {
+              "height": "CUSTOM"
+            },
+            "heightMode": "fixed",
+            "aspectRatio": 1.09,
+            "style": {
+              "alignSelf": "center"
+            }
+          },
+          "bbox": {
+            "left": 0,
+            "width": 3,
+            "height": "176px"
+          }
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_69",
+          "setting": {
+            "autoProps": {
+              "height": "AUTO"
+            },
+            "heightMode": "fixed",
+            "aspectRatio": 0.35,
+            "style": {
+              "alignSelf": "center"
+            }
+          },
+          "bbox": {
+            "left": 3,
+            "width": 9,
+            "height": "176px"
+          }
+        }
+      },
+      "type": "ROW",
+      "label": "Default",
+      "order": [
+        "0",
+        "1"
+      ],
+      "setting": {
+        "style": {
+          "padding": {
+            "number": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "unit": "px"
+          }
+        }
+      }
+    },
+    "layout_16": {
+      "content": {},
+      "type": "FIXED",
+      "label": "Map FixedLayout",
+      "order": []
+    },
+    "layout_19": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "bbox": {
+            "left": "6px",
+            "top": "50%",
+            "width": "29px",
+            "height": "38px",
+            "right": "88.5%",
+            "bottom": "10.4%"
+          },
+          "widgetId": "widget_74",
+          "setting": {
+            "lockParent": true,
+            "vCenter": true,
+            "hCenter": false,
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM",
+              "top": true,
+              "bottom": false,
+              "left": false,
+              "right": true
+            },
+            "heightMode": "ratio",
+            "aspectRatio": 1
+          },
+          "isPending": false
+        },
+        "1": {
+          "type": "WIDGET",
+          "bbox": {
+            "left": "48px",
+            "width": "62.3%",
+            "height": "29px",
+            "right": "64px",
+            "top": "50%",
+            "bottom": "4px"
+          },
+          "widgetId": "widget_75",
+          "setting": {
+            "lockParent": true,
+            "autoProps": {
+              "width": true,
+              "height": "CUSTOM",
+              "top": true,
+              "bottom": false,
+              "right": true,
+              "left": false
+            },
+            "vCenter": true,
+            "hCenter": false
+          },
+          "isPending": false
+        },
+        "2": {
+          "type": "WIDGET",
+          "bbox": {
+            "left": 400,
+            "top": "50%",
+            "width": "40.00px",
+            "height": "40.00px",
+            "right": "15.00px",
+            "bottom": "28.4944%"
+          },
+          "widgetId": "widget_76",
+          "setting": {
+            "lockParent": true,
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": false,
+              "left": true,
+              "right": false,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": true,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "0",
+        "1",
+        "2"
+      ],
+      "label": "Default"
+    },
+    "layout_20": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "bbox": {
+            "left": "50%",
+            "top": "10.00px",
+            "width": "80.00px",
+            "height": "80.00px",
+            "right": "0px",
+            "bottom": "51.3%"
+          },
+          "widgetId": "widget_79",
+          "setting": {
+            "lockParent": true,
+            "vCenter": false,
+            "hCenter": true,
+            "autoProps": {
+              "width": "CUSTOM",
+              "right": true,
+              "left": false,
+              "top": false,
+              "bottom": true
+            }
+          },
+          "isPending": false
+        },
+        "2": {
+          "type": "WIDGET",
+          "bbox": {
+            "left": "0px",
+            "top": "184px",
+            "width": "262px",
+            "height": "16.2%",
+            "right": "0px",
+            "bottom": "0px"
+          },
+          "widgetId": "widget_81",
+          "setting": {
+            "lockParent": true,
+            "autoProps": {
+              "width": true,
+              "top": true,
+              "right": false,
+              "left": true,
+              "bottom": false
+            }
+          }
+        },
+        "3": {
+          "type": "WIDGET",
+          "bbox": {
+            "left": "7px",
+            "top": "100.00px",
+            "width": "195px",
+            "height": "29.20%",
+            "right": "7px",
+            "bottom": "40px"
+          },
+          "widgetId": "widget_82",
+          "setting": {
+            "lockParent": true,
+            "autoProps": {
+              "width": true,
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": true,
+              "height": "AUTO"
+            },
+            "vCenter": false
+          }
+        }
+      },
+      "order": [
+        "0",
+        "2",
+        "3"
+      ],
+      "label": "Default"
+    },
+    "layout_21": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_89",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            }
+          }
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_78",
+          "bbox": {
+            "left": "50.00px",
+            "right": "50.00px",
+            "top": "50.00px",
+            "bottom": "50.00px",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Primero",
+      "order": [
+        "0",
+        "1"
+      ]
+    },
+    "layout_22": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_91",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Segundo",
+      "order": [
+        "0"
+      ]
+    },
+    "layout_24": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_92",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_71",
+          "bbox": {
+            "left": "50.00px",
+            "right": "50.00px",
+            "top": "50.00px",
+            "bottom": "50.00px",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_97",
+          "bbox": {
+            "left": "23.1%",
+            "right": "0%",
+            "top": "0.0%",
+            "bottom": "65.3%",
+            "width": "100.00px",
+            "height": "34.7%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": true,
+              "height": "AUTO"
+            },
+            "vCenter": false,
+            "hCenter": false,
+            "style": {
+              "transform": {
+                "rotate": 180
+              }
+            }
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Primero",
+      "order": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "layout_25": {
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_73",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "75.00px",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_99",
+          "bbox": {
+            "left": "0px",
+            "right": "0px",
+            "top": "0.0%",
+            "bottom": "90.7%",
+            "width": "100.0%",
+            "height": "75.00px"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": true,
+              "width": "STRETCH"
+            },
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Segundo",
+      "order": [
+        "1",
+        "2"
+      ]
+    },
+    "layout_26": {
+      "type": "GRID",
+      "order": [
+        "0",
+        "1",
+        "3",
+        "5"
+      ],
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "bbox": {
+            "width": 100
+          },
+          "gridType": 3,
+          "widgetId": "widget_100",
+          "expandable": true
+        }
+      },
+      "setting": {
+        "rootItem": "0"
+      },
+      "label": "Default"
+    }
+  },
+  "exbVersion": "1.14.0",
+  "mainSizeMode": "LARGE",
+  "theme": "themes/default/",
+  "forBuilderAttributes": {
+    "lockLayout": false
+  },
+  "template": "blankfullscreen",
+  "widgets": {
+    "widget_1": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_1/1707849827012.png",
+            "originalUrl": "${appResourceUrl}/images/widget_1/1707849827012.png",
+            "fileName": "1707849827012.png",
+            "originalName": "Experto_Banner.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707849827012",
+            "isUseCompress": false,
+            "originalWidth": 2023,
+            "originalHeight": 1137
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FILL"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_1"
+    },
+    "widget_2": {
+      "uri": "widgets/common/menu/",
+      "version": "1.14.0",
+      "label": "Menú",
+      "config": {
+        "type": "nav",
+        "menuStyle": "underline",
+        "vertical": true,
+        "advanced": true,
+        "standard": {
+          "icon": null,
+          "anchor": "",
+          "submenuMode": "foldable",
+          "textAlign": "left",
+          "gap": "0px",
+          "showIcon": false
+        },
+        "variant": {
+          "size": {
+            "fontSize": "0.875rem",
+            "lineHeight": 1.5,
+            "paddingX": "1rem",
+            "paddingY": "0.25rem"
+          },
+          "gutter": "0.25rem",
+          "icon": {
+            "spacing": "0.5rem"
+          },
+          "root": {
+            "border": {
+              "width": 0
+            },
+            "borderRadius": "0.125rem"
+          },
+          "item": {
+            "default": {
+              "color": "#181818",
+              "bg": "${colors.transparent}",
+              "border": {
+                "color": "",
+                "width": "2px"
+              },
+              "borderRadius": "0.125rem",
+              "icon": {
+                "size": "16px"
+              },
+              "size": "16px",
+              "bold": true
+            },
+            "hover": {
+              "color": "#74deff",
+              "border": {
+                "color": "transparent",
+                "width": "2px"
+              },
+              "borderRadius": "0.125rem",
+              "icon": {
+                "color": "var(--primary)",
+                "size": "16px"
+              },
+              "size": "16px",
+              "bold": true
+            },
+            "active": {
+              "color": "#74deff",
+              "border": {
+                "color": "#74deff",
+                "width": "8px"
+              },
+              "borderRadius": "0.125rem",
+              "icon": {
+                "color": "var(--primary)",
+                "size": "16px"
+              },
+              "size": "16px",
+              "bold": true
+            },
+            "disabled": {
+              "color": "#989898",
+              "shadow": "none",
+              "borderRadius": "0.125rem"
+            }
+          }
+        },
+        "paper": {
+          "bg": "#f0f0f0",
+          "color": "white",
+          "paddingX": 0,
+          "paddingY": 0,
+          "border": {
+            "width": 0,
+            "color": "transparent"
+          }
+        }
+      },
+      "id": "widget_2"
+    },
+    "widget_3": {
+      "uri": "widgets/layout/sidebar/",
+      "version": "1.14.0",
+      "label": "Barra lateral",
+      "config": {
+        "direction": "HORIZONTAL",
+        "collapseSide": "FIRST",
+        "overlay": false,
+        "size": "350px",
+        "divider": {
+          "visible": true,
+          "lineStyle": {
+            "type": "solid",
+            "color": "var(--light-500)",
+            "width": "1px"
+          }
+        },
+        "resizable": true,
+        "toggleBtn": {
+          "visible": false,
+          "iconSource": 0,
+          "icon": "LEFT",
+          "offsetX": 15,
+          "offsetY": 0,
+          "position": "CENTER",
+          "iconSize": 14,
+          "width": 15,
+          "height": 60,
+          "border": {
+            "type": "solid",
+            "color": "var(--light-500)",
+            "width": "1px"
+          },
+          "color": {
+            "normal": {
+              "icon": {
+                "useTheme": false,
+                "color": "var(--black)"
+              },
+              "bg": {
+                "useTheme": true,
+                "color": "var(--light)"
+              }
+            },
+            "hover": {
+              "bg": {
+                "useTheme": true,
+                "color": "var(--light)"
+              }
+            }
+          },
+          "expandStyle": {
+            "style": {
+              "borderRadius": "0 92px 92px 0"
+            }
+          },
+          "collapseStyle": {
+            "style": {
+              "borderRadius": "0 92px 92px 0"
+            }
+          }
+        },
+        "defaultState": 1
+      },
+      "id": "widget_3",
+      "layouts": {
+        "FIRST": {
+          "LARGE": "layout_4"
+        },
+        "SECOND": {
+          "LARGE": "layout_5"
+        }
+      }
+    },
+    "widget_4": {
+      "uri": "widgets/common/text/",
+      "version": "1.14.0",
+      "label": "Texto",
+      "config": {
+        "text": "<p><strong style=\"color: rgb(0, 0, 0); font-size: 20px; font-family: &quot;Avenir Next&quot;;\">Experience Builder</strong></p><p><span style=\"font-size: 14px; color: rgb(0, 0, 0);\">Developer SDK</span></p>",
+        "placeholder": "Haga doble clic para editar texto",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true
+        }
+      },
+      "id": "widget_4"
+    },
+    "widget_5": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 2",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_5/1707851060467.png",
+            "originalUrl": "${appResourceUrl}/images/widget_5/1707851060467.png",
+            "fileName": "1707851060467.png",
+            "originalName": "ExperienceBuilder_icon.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707851060467",
+            "isUseCompress": false,
+            "originalWidth": 220,
+            "originalHeight": 220
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_5"
+    },
+    "widget_6": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 3",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_6/1707852139635.png",
+            "originalUrl": "${appResourceUrl}/images/widget_6/1707852139635.png",
+            "fileName": "1707852139635.png",
+            "originalName": "esquina_img_experto.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707852139635",
+            "isUseCompress": false,
+            "originalWidth": 417,
+            "originalHeight": 461
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_6"
+    },
+    "widget_26": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor",
+      "config": {
+        "direction": "Vertical",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_26"
+    },
+    "widget_27": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 2",
+      "config": {
+        "direction": "Horizontal",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_27"
+    },
+    "widget_28": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 3",
+      "config": {
+        "direction": "Vertical",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_28"
+    },
+    "widget_29": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 4",
+      "config": {
+        "direction": "Horizontal",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_29"
+    },
+    "widget_30": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 5",
+      "config": {
+        "direction": "Horizontal",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_30"
+    },
+    "widget_31": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 13",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_31/1707852677621.jpg",
+            "originalUrl": "${appResourceUrl}/images/widget_31/1707852677621.jpg",
+            "fileName": "1707852677621.jpg",
+            "originalName": "esri_logo.jpg",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/jpeg",
+            "originalId": "1707852677621",
+            "isUseCompress": false,
+            "originalWidth": 66,
+            "originalHeight": 36
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_31"
+    },
+    "widget_32": {
+      "uri": "widgets/layout/sidebar/",
+      "version": "1.14.0",
+      "label": "Barra lateral 2",
+      "config": {
+        "direction": "HORIZONTAL",
+        "collapseSide": "FIRST",
+        "overlay": false,
+        "size": "350px",
+        "divider": {
+          "visible": true,
+          "lineStyle": {
+            "type": "solid",
+            "color": "var(--light-500)",
+            "width": "1px"
+          }
+        },
+        "resizable": true,
+        "toggleBtn": {
+          "visible": false,
+          "iconSource": 0,
+          "icon": "LEFT",
+          "offsetX": 15,
+          "offsetY": 0,
+          "position": "CENTER",
+          "iconSize": 14,
+          "width": 15,
+          "height": 60,
+          "border": {
+            "type": "solid",
+            "color": "var(--light-500)",
+            "width": "1px"
+          },
+          "color": {
+            "normal": {
+              "icon": {
+                "useTheme": false,
+                "color": "var(--black)"
+              },
+              "bg": {
+                "useTheme": true,
+                "color": "var(--light)"
+              }
+            },
+            "hover": {
+              "bg": {
+                "useTheme": true,
+                "color": "var(--light)"
+              }
+            }
+          },
+          "expandStyle": {
+            "style": {
+              "borderRadius": "0 92px 92px 0"
+            }
+          },
+          "collapseStyle": {
+            "style": {
+              "borderRadius": "0 92px 92px 0"
+            }
+          }
+        },
+        "defaultState": 1
+      },
+      "id": "widget_32",
+      "layouts": {
+        "FIRST": {
+          "LARGE": "layout_7"
+        },
+        "SECOND": {
+          "LARGE": "layout_8"
+        }
+      }
+    },
+    "widget_33": {
+      "uri": "widgets/common/text/",
+      "version": "1.14.0",
+      "label": "Texto 2",
+      "config": {
+        "text": "<p><strong style=\"color: rgb(0, 0, 0); font-size: 20px; font-family: &quot;Avenir Next&quot;;\">Experience Builder</strong></p><p><span style=\"font-size: 14px; color: rgb(0, 0, 0);\">Developer SDK</span></p>",
+        "placeholder": "Haga doble clic para editar texto",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true
+        }
+      },
+      "id": "widget_33"
+    },
+    "widget_34": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 14",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_5/1707851060467.png",
+            "originalUrl": "${appResourceUrl}/images/widget_5/1707851060467.png",
+            "fileName": "1707851060467.png",
+            "originalName": "ExperienceBuilder_icon.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707851060467",
+            "isUseCompress": false,
+            "originalWidth": 220,
+            "originalHeight": 220
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_34"
+    },
+    "widget_35": {
+      "uri": "widgets/common/menu/",
+      "version": "1.14.0",
+      "label": "Menú 2",
+      "config": {
+        "type": "nav",
+        "menuStyle": "underline",
+        "vertical": true,
+        "advanced": true,
+        "standard": {
+          "icon": null,
+          "anchor": "",
+          "submenuMode": "foldable",
+          "textAlign": "left",
+          "gap": "0px",
+          "showIcon": false
+        },
+        "variant": {
+          "size": {
+            "fontSize": "0.875rem",
+            "lineHeight": 1.5,
+            "paddingX": "1rem",
+            "paddingY": "0.25rem"
+          },
+          "gutter": "0.25rem",
+          "icon": {
+            "spacing": "0.5rem"
+          },
+          "root": {
+            "border": {
+              "width": 0
+            },
+            "borderRadius": "0.125rem"
+          },
+          "item": {
+            "default": {
+              "color": "#181818",
+              "bg": "${colors.transparent}",
+              "border": {
+                "color": "",
+                "width": "2px"
+              },
+              "borderRadius": "0.125rem",
+              "icon": {
+                "size": "16px"
+              },
+              "size": "16px",
+              "bold": true
+            },
+            "hover": {
+              "color": "#74deff",
+              "border": {
+                "color": "transparent",
+                "width": "2px"
+              },
+              "borderRadius": "0.125rem",
+              "icon": {
+                "color": "var(--primary)",
+                "size": "16px"
+              },
+              "size": "16px",
+              "bold": true
+            },
+            "active": {
+              "color": "#74deff",
+              "border": {
+                "color": "#74deff",
+                "width": "8px"
+              },
+              "borderRadius": "0.125rem",
+              "icon": {
+                "color": "var(--primary)",
+                "size": "16px"
+              },
+              "size": "16px",
+              "bold": true
+            },
+            "disabled": {
+              "color": "#989898",
+              "shadow": "none",
+              "borderRadius": "0.125rem"
+            }
+          }
+        },
+        "paper": {
+          "bg": "#f0f0f0",
+          "color": "white",
+          "paddingX": 0,
+          "paddingY": 0,
+          "border": {
+            "width": 0,
+            "color": "transparent"
+          }
+        }
+      },
+      "id": "widget_35"
+    },
+    "widget_36": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 6",
+      "config": {
+        "direction": "Vertical",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_36"
+    },
+    "widget_37": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 15",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_6/1707852139635.png",
+            "originalUrl": "${appResourceUrl}/images/widget_6/1707852139635.png",
+            "fileName": "1707852139635.png",
+            "originalName": "esquina_img_experto.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707852139635",
+            "isUseCompress": false,
+            "originalWidth": 417,
+            "originalHeight": 461
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_37"
+    },
+    "widget_38": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 7",
+      "config": {
+        "direction": "Horizontal",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_38"
+    },
+    "widget_39": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 8",
+      "config": {
+        "direction": "Vertical",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_39"
+    },
+    "widget_40": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 9",
+      "config": {
+        "direction": "Horizontal",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_40"
+    },
+    "widget_41": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 10",
+      "config": {
+        "direction": "Horizontal",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_41"
+    },
+    "widget_42": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 16",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_31/1707852677621.jpg",
+            "originalUrl": "${appResourceUrl}/images/widget_31/1707852677621.jpg",
+            "fileName": "1707852677621.jpg",
+            "originalName": "esri_logo.jpg",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/jpeg",
+            "originalId": "1707852677621",
+            "isUseCompress": false,
+            "originalWidth": 66,
+            "originalHeight": 36
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_42"
+    },
+    "widget_44": {
+      "uri": "widgets/layout/sidebar/",
+      "version": "1.14.0",
+      "label": "Barra lateral 3",
+      "config": {
+        "direction": "HORIZONTAL",
+        "collapseSide": "FIRST",
+        "overlay": false,
+        "size": "350px",
+        "divider": {
+          "visible": true,
+          "lineStyle": {
+            "type": "solid",
+            "color": "var(--light-500)",
+            "width": "0px"
+          }
+        },
+        "resizable": false,
+        "toggleBtn": {
+          "visible": false,
+          "iconSource": 0,
+          "icon": "LEFT",
+          "offsetX": 15,
+          "offsetY": 0,
+          "position": "CENTER",
+          "iconSize": 14,
+          "width": 15,
+          "height": 60,
+          "border": {
+            "type": "solid",
+            "color": "var(--light-500)",
+            "width": "1px"
+          },
+          "color": {
+            "normal": {
+              "icon": {
+                "useTheme": false,
+                "color": "var(--black)"
+              },
+              "bg": {
+                "useTheme": true,
+                "color": "var(--light)"
+              }
+            },
+            "hover": {
+              "bg": {
+                "useTheme": true,
+                "color": "var(--light)"
+              }
+            }
+          },
+          "expandStyle": {
+            "style": {
+              "borderRadius": "0 92px 92px 0"
+            }
+          },
+          "collapseStyle": {
+            "style": {
+              "borderRadius": "0 92px 92px 0"
+            }
+          }
+        },
+        "defaultState": 1
+      },
+      "id": "widget_44",
+      "layouts": {
+        "FIRST": {
+          "LARGE": "layout_10"
+        },
+        "SECOND": {
+          "LARGE": "layout_11"
+        }
+      }
+    },
+    "widget_45": {
+      "uri": "widgets/common/text/",
+      "version": "1.14.0",
+      "label": "Texto 3",
+      "config": {
+        "text": "<p><strong style=\"color: rgb(0, 0, 0); font-size: 20px; font-family: &quot;Avenir Next&quot;;\">Experience Builder</strong></p><p><span style=\"font-size: 14px; color: rgb(0, 0, 0);\">Developer SDK</span></p>",
+        "placeholder": "Haga doble clic para editar texto",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true
+        }
+      },
+      "id": "widget_45"
+    },
+    "widget_46": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 18",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_5/1707851060467.png",
+            "originalUrl": "${appResourceUrl}/images/widget_5/1707851060467.png",
+            "fileName": "1707851060467.png",
+            "originalName": "ExperienceBuilder_icon.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707851060467",
+            "isUseCompress": false,
+            "originalWidth": 220,
+            "originalHeight": 220
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_46"
+    },
+    "widget_47": {
+      "uri": "widgets/common/menu/",
+      "version": "1.14.0",
+      "label": "Menú 3",
+      "config": {
+        "type": "nav",
+        "menuStyle": "underline",
+        "vertical": true,
+        "advanced": true,
+        "standard": {
+          "icon": null,
+          "anchor": "",
+          "submenuMode": "foldable",
+          "textAlign": "left",
+          "gap": "0px",
+          "showIcon": false
+        },
+        "variant": {
+          "size": {
+            "fontSize": "0.875rem",
+            "lineHeight": 1.5,
+            "paddingX": "1rem",
+            "paddingY": "0.25rem"
+          },
+          "gutter": "0.25rem",
+          "icon": {
+            "spacing": "0.5rem"
+          },
+          "root": {
+            "border": {
+              "width": 0
+            },
+            "borderRadius": "0.125rem"
+          },
+          "item": {
+            "default": {
+              "color": "#181818",
+              "bg": "${colors.transparent}",
+              "border": {
+                "color": "",
+                "width": "2px"
+              },
+              "borderRadius": "0.125rem",
+              "icon": {
+                "size": "16px"
+              },
+              "size": "16px",
+              "bold": true
+            },
+            "hover": {
+              "color": "#74deff",
+              "border": {
+                "color": "transparent",
+                "width": "2px"
+              },
+              "borderRadius": "0.125rem",
+              "icon": {
+                "color": "var(--primary)",
+                "size": "16px"
+              },
+              "size": "16px",
+              "bold": true
+            },
+            "active": {
+              "color": "#74deff",
+              "border": {
+                "color": "#74deff",
+                "width": "8px"
+              },
+              "borderRadius": "0.125rem",
+              "icon": {
+                "color": "var(--primary)",
+                "size": "16px"
+              },
+              "size": "16px",
+              "bold": true
+            },
+            "disabled": {
+              "color": "#989898",
+              "shadow": "none",
+              "borderRadius": "0.125rem"
+            }
+          }
+        },
+        "paper": {
+          "bg": "#f0f0f0",
+          "color": "white",
+          "paddingX": 0,
+          "paddingY": 0,
+          "border": {
+            "width": 0,
+            "color": "transparent"
+          }
+        }
+      },
+      "id": "widget_47"
+    },
+    "widget_48": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 11",
+      "config": {
+        "direction": "Vertical",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_48"
+    },
+    "widget_49": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 19",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_6/1707852139635.png",
+            "originalUrl": "${appResourceUrl}/images/widget_6/1707852139635.png",
+            "fileName": "1707852139635.png",
+            "originalName": "esquina_img_experto.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707852139635",
+            "isUseCompress": false,
+            "originalWidth": 417,
+            "originalHeight": 461
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_49"
+    },
+    "widget_50": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 12",
+      "config": {
+        "direction": "Horizontal",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_50"
+    },
+    "widget_51": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 13",
+      "config": {
+        "direction": "Vertical",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_51"
+    },
+    "widget_52": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 14",
+      "config": {
+        "direction": "Horizontal",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_52"
+    },
+    "widget_53": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 15",
+      "config": {
+        "direction": "Horizontal",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_53"
+    },
+    "widget_54": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 20",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_31/1707852677621.jpg",
+            "originalUrl": "${appResourceUrl}/images/widget_31/1707852677621.jpg",
+            "fileName": "1707852677621.jpg",
+            "originalName": "esri_logo.jpg",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/jpeg",
+            "originalId": "1707852677621",
+            "isUseCompress": false,
+            "originalWidth": 66,
+            "originalHeight": 36
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_54"
+    },
+    "widget_56": {
+      "uri": "widgets/layout/sidebar/",
+      "version": "1.14.0",
+      "label": "Barra lateral 4",
+      "config": {
+        "direction": "HORIZONTAL",
+        "collapseSide": "FIRST",
+        "overlay": false,
+        "size": "350px",
+        "divider": {
+          "visible": true,
+          "lineStyle": {
+            "type": "solid",
+            "color": "var(--light-500)",
+            "width": "1px"
+          }
+        },
+        "resizable": true,
+        "toggleBtn": {
+          "visible": false,
+          "iconSource": 0,
+          "icon": "LEFT",
+          "offsetX": 15,
+          "offsetY": 0,
+          "position": "CENTER",
+          "iconSize": 14,
+          "width": 15,
+          "height": 60,
+          "border": {
+            "type": "solid",
+            "color": "var(--light-500)",
+            "width": "1px"
+          },
+          "color": {
+            "normal": {
+              "icon": {
+                "useTheme": false,
+                "color": "var(--black)"
+              },
+              "bg": {
+                "useTheme": true,
+                "color": "var(--light)"
+              }
+            },
+            "hover": {
+              "bg": {
+                "useTheme": true,
+                "color": "var(--light)"
+              }
+            }
+          },
+          "expandStyle": {
+            "style": {
+              "borderRadius": "0 92px 92px 0"
+            }
+          },
+          "collapseStyle": {
+            "style": {
+              "borderRadius": "0 92px 92px 0"
+            }
+          }
+        },
+        "defaultState": 1
+      },
+      "id": "widget_56",
+      "layouts": {
+        "FIRST": {
+          "LARGE": "layout_13"
+        },
+        "SECOND": {
+          "LARGE": "layout_14"
+        }
+      }
+    },
+    "widget_57": {
+      "uri": "widgets/common/text/",
+      "version": "1.14.0",
+      "label": "Texto 4",
+      "config": {
+        "text": "<p><strong style=\"color: rgb(0, 0, 0); font-size: 20px; font-family: &quot;Avenir Next&quot;;\">Experience Builder</strong></p><p><span style=\"font-size: 14px; color: rgb(0, 0, 0);\">Developer SDK</span></p>",
+        "placeholder": "Haga doble clic para editar texto",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true
+        }
+      },
+      "id": "widget_57"
+    },
+    "widget_58": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 22",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_5/1707851060467.png",
+            "originalUrl": "${appResourceUrl}/images/widget_5/1707851060467.png",
+            "fileName": "1707851060467.png",
+            "originalName": "ExperienceBuilder_icon.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707851060467",
+            "isUseCompress": false,
+            "originalWidth": 220,
+            "originalHeight": 220
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_58"
+    },
+    "widget_59": {
+      "uri": "widgets/common/menu/",
+      "version": "1.14.0",
+      "label": "Menú 4",
+      "config": {
+        "type": "nav",
+        "menuStyle": "underline",
+        "vertical": true,
+        "advanced": true,
+        "standard": {
+          "icon": null,
+          "anchor": "",
+          "submenuMode": "foldable",
+          "textAlign": "left",
+          "gap": "0px",
+          "showIcon": false
+        },
+        "variant": {
+          "size": {
+            "fontSize": "0.875rem",
+            "lineHeight": 1.5,
+            "paddingX": "1rem",
+            "paddingY": "0.25rem"
+          },
+          "gutter": "0.25rem",
+          "icon": {
+            "spacing": "0.5rem"
+          },
+          "root": {
+            "border": {
+              "width": 0
+            },
+            "borderRadius": "0.125rem"
+          },
+          "item": {
+            "default": {
+              "color": "#181818",
+              "bg": "${colors.transparent}",
+              "border": {
+                "color": "",
+                "width": "2px"
+              },
+              "borderRadius": "0.125rem",
+              "icon": {
+                "size": "16px"
+              },
+              "size": "16px",
+              "bold": true
+            },
+            "hover": {
+              "color": "#74deff",
+              "border": {
+                "color": "transparent",
+                "width": "2px"
+              },
+              "borderRadius": "0.125rem",
+              "icon": {
+                "color": "var(--primary)",
+                "size": "16px"
+              },
+              "size": "16px",
+              "bold": true
+            },
+            "active": {
+              "color": "#74deff",
+              "border": {
+                "color": "#74deff",
+                "width": "8px"
+              },
+              "borderRadius": "0.125rem",
+              "icon": {
+                "color": "var(--primary)",
+                "size": "16px"
+              },
+              "size": "16px",
+              "bold": true
+            },
+            "disabled": {
+              "color": "#989898",
+              "shadow": "none",
+              "borderRadius": "0.125rem"
+            }
+          }
+        },
+        "paper": {
+          "bg": "#f0f0f0",
+          "color": "white",
+          "paddingX": 0,
+          "paddingY": 0,
+          "border": {
+            "width": 0,
+            "color": "transparent"
+          }
+        }
+      },
+      "id": "widget_59"
+    },
+    "widget_60": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 16",
+      "config": {
+        "direction": "Vertical",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_60"
+    },
+    "widget_61": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 23",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_6/1707852139635.png",
+            "originalUrl": "${appResourceUrl}/images/widget_6/1707852139635.png",
+            "fileName": "1707852139635.png",
+            "originalName": "esquina_img_experto.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707852139635",
+            "isUseCompress": false,
+            "originalWidth": 417,
+            "originalHeight": 461
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_61"
+    },
+    "widget_62": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 17",
+      "config": {
+        "direction": "Horizontal",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_62"
+    },
+    "widget_63": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 18",
+      "config": {
+        "direction": "Vertical",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_63"
+    },
+    "widget_64": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 19",
+      "config": {
+        "direction": "Horizontal",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_64"
+    },
+    "widget_65": {
+      "uri": "widgets/common/divider/",
+      "version": "1.14.0",
+      "label": "Divisor 20",
+      "config": {
+        "direction": "Horizontal",
+        "strokeStyle": {
+          "type": "Style0",
+          "color": "var(--dark)",
+          "size": "15px"
+        },
+        "pointStart": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "pointEnd": {
+          "pointStyle": "None",
+          "pointSize": 3
+        },
+        "themeStyle": {
+          "quickStyleType": "None"
+        }
+      },
+      "id": "widget_65"
+    },
+    "widget_66": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 24",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_31/1707852677621.jpg",
+            "originalUrl": "${appResourceUrl}/images/widget_31/1707852677621.jpg",
+            "fileName": "1707852677621.jpg",
+            "originalName": "esri_logo.jpg",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/jpeg",
+            "originalId": "1707852677621",
+            "isUseCompress": false,
+            "originalWidth": 66,
+            "originalHeight": 36
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_66"
+    },
+    "widget_67": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 25",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_1/1707849827012.png",
+            "originalUrl": "${appResourceUrl}/images/widget_1/1707849827012.png",
+            "fileName": "1707849827012.png",
+            "originalName": "Experto_Banner.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707849827012",
+            "isUseCompress": false,
+            "originalWidth": 2023,
+            "originalHeight": 1137
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FILL"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_67"
+    },
+    "widget_68": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 26",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_5/1707851060467.png",
+            "originalUrl": "${appResourceUrl}/images/widget_5/1707851060467.png",
+            "fileName": "1707851060467.png",
+            "originalName": "ExperienceBuilder_icon.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707851060467",
+            "isUseCompress": false,
+            "originalWidth": 220,
+            "originalHeight": 220
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_68"
+    },
+    "widget_69": {
+      "uri": "widgets/common/text/",
+      "version": "1.14.0",
+      "label": "Texto 5",
+      "config": {
+        "text": "<p><strong style=\"font-size: 50px; color: rgb(255, 255, 255);\">Experience Builder</strong></p><p><span style=\"color: rgb(116, 222, 255); font-size: 30px;\">Developer SDK</span></p><p>Edición 2024 / 2025</p><p>Profesor: Alejandro Pequeño Pulleiro</p>",
+        "placeholder": "Haga doble clic para editar texto",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true
+        }
+      },
+      "id": "widget_69"
+    },
+    "widget_70": {
+      "uri": "widgets/layout/row/",
+      "version": "1.14.0",
+      "label": "Fila",
+      "config": {
+        "space": 10,
+        "style": {
+          "padding": {
+            "number": [
+              10
+            ],
+            "unit": "px"
+          }
+        }
+      },
+      "id": "widget_70",
+      "layouts": {
+        "DEFAULT": {
+          "LARGE": "layout_15"
+        }
+      },
+      "style": {
+        "background": {
+          "color": "rgba(0,0,0,0.4)",
+          "fillType": "fill"
+        }
+      }
+    },
+    "widget_71": {
+      "uri": "widgets/arcgis/arcgis-map/",
+      "version": "1.14.0",
+      "label": "Mapa",
+      "config": {
+        "toolConfig": {
+          "canZoom": true,
+          "canHome": true,
+          "canSearch": true,
+          "canNavigation": true,
+          "canExtentNavigate": true,
+          "canLocate": false
+        },
+        "isUseCustomMapState": false,
+        "initialMapDataSourceID": "dataSource_1",
+        "initialMapState": null
+      },
+      "id": "widget_71",
+      "layouts": {
+        "MapFixedLayout": {
+          "LARGE": "layout_16"
+        }
+      },
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1",
+          "mainDataSourceId": "dataSource_1"
+        }
+      ],
+      "style": {
+        "border": {
+          "type": "solid",
+          "color": "#ffffff",
+          "width": "2px"
+        }
+      }
+    },
+    "widget_73": {
+      "uri": "widgets/common/list/",
+      "version": "1.14.0",
+      "label": "Lista",
+      "config": {
+        "maxItems": 100,
+        "space": 10,
+        "verticalSpace": 10,
+        "horizontalSpace": 10,
+        "itemsPerPage": 10,
+        "isItemStyleConfirm": true,
+        "isInitialed": true,
+        "pageStyle": "SCROLL",
+        "itemStyle": "STYLE5",
+        "hoverType": "HOVER0",
+        "selectedStyle": "STYLE0",
+        "differentOddEven": false,
+        "scrollBarOpen": true,
+        "direction": "VERTICAL",
+        "alignType": "CENTER",
+        "scrollStep": 2,
+        "cardConfigs": {
+          "DEFAULT": {
+            "cardSize": {
+              "LARGE": {
+                "width": 299,
+                "height": 62
+              }
+            },
+            "enable": true,
+            "backgroundStyle": {
+              "border": {
+                "type": "solid",
+                "color": "var(--light-200)",
+                "width": "1px"
+              }
+            },
+            "listLayout": "Custom"
+          },
+          "HOVER": {
+            "cardSize": {
+              "LARGE": {
+                "width": 299,
+                "height": 62
+              }
+            },
+            "enable": false,
+            "backgroundStyle": {
+              "border": {
+                "type": "solid",
+                "color": "var(--light-400)",
+                "width": "1px"
+              }
+            },
+            "listLayout": "Auto"
+          },
+          "SELECTED": {
+            "cardSize": {
+              "LARGE": {
+                "width": 299,
+                "height": 62
+              }
+            },
+            "backgroundStyle": {
+              "border": {
+                "type": "dashed",
+                "color": "var(--dark-300)",
+                "width": "3px"
+              }
+            },
+            "selectionMode": "SINGLE",
+            "listLayout": "Auto"
+          }
+        },
+        "style": {
+          "id": "default"
+        },
+        "isCheckEmptyTemplate": false,
+        "filters": null,
+        "isShowAutoRefresh": false,
+        "layoutType": "ROW",
+        "keepAspectRatio": false,
+        "navigatorOpen": false,
+        "searchOpen": true,
+        "sortOpen": false,
+        "filterOpen": false,
+        "sorts": [
+          {
+            "ruleOptionName": "Option0",
+            "isEditOptionName": false,
+            "rule": [
+              {
+                "jimuFieldName": "",
+                "order": "ASC"
+              }
+            ]
+          }
+        ],
+        "searchFields": [
+          "nombre_y_apellidos"
+        ]
+      },
+      "id": "widget_73",
+      "useDataSourcesEnabled": true,
+      "layouts": {
+        "DEFAULT": {
+          "LARGE": "layout_19"
+        }
+      },
+      "dataActions": {
+        "showOnMap": {
+          "config": {
+            "isUseCustomSymbol": true,
+            "symbolOption": {
+              "pointSymbol": {
+                "type": "esriSMS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0,
+                "size": 12,
+                "style": "esriSMSCircle",
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                }
+              },
+              "polylineSymbol": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "polygonSymbol": {
+                "type": "esriSFS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        }
+      },
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+          "mainDataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "nombre_y_apellidos"
+          ]
+        }
+      ],
+      "style": {
+        "background": {
+          "color": "#ffffff",
+          "fillType": "fill",
+          "image": {
+            "url": ""
+          }
+        }
+      }
+    },
+    "widget_74": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 27",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_5/1707851060467.png",
+            "originalUrl": "${appResourceUrl}/images/widget_5/1707851060467.png",
+            "fileName": "1707851060467.png",
+            "originalName": "ExperienceBuilder_icon.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707851060467",
+            "isUseCompress": false,
+            "originalWidth": 220,
+            "originalHeight": 220,
+            "cropParam": {
+              "svgViewBox": "0 0 28 28",
+              "svgPath": "M28 14c0 7.732-6.268 14-14 14S0 21.732 0 14 6.268 0 14 0s14 6.268 14 14z",
+              "cropShape": "circle"
+            }
+          },
+          "dynamicUrlType": null,
+          "imgSourceType": "",
+          "srcExpression": null,
+          "altTextWithAttachmentName": null,
+          "toolTipWithAttachmentName": null,
+          "isSelectedFromRepeatedDataSourceContext": true,
+          "useDataSourceForMainDataAndViewSelector": {
+            "dataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+            "mainDataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+            "rootDataSourceId": "dataSource_1"
+          },
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_74",
+      "useDataSourcesEnabled": true,
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+          "mainDataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+          "rootDataSourceId": "dataSource_1"
+        }
+      ]
+    },
+    "widget_75": {
+      "uri": "widgets/common/text/",
+      "version": "1.14.0",
+      "label": "Texto 6",
+      "config": {
+        "text": "<p><span style=\"font-size: 16px; color: var(--dark);\">﻿</span><span style=\"color: var(--dark);\"><exp data-uniqueid=\"c414bb65_77d8_b0f3_3ed8_d02259ca8ebd\" data-dsid=\"dataSource_1-18ea9b02dc9-layer-137\" data-expression=\"%7B%22name%22%3A%22%7BNombre%20y%20Apellidos%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BNombre%20y%20Apellidos%7D%22%2C%22dataSourceId%22%3A%22dataSource_1-18ea9b02dc9-layer-137%22%2C%22jimuFieldName%22%3A%22nombre_y_apellidos%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">{Nombre y Apellidos}</span>﻿</exp>   </span></p>",
+        "placeholder": "<p><span style=\"font-size: 16px;color: var(--dark-800);\">Haga doble clic para editar el texto</span></p>",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true,
+          "overflow": "scroll",
+          "padding": "p-1"
+        }
+      },
+      "id": "widget_75",
+      "useDataSourcesEnabled": true,
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+          "mainDataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "nombre_y_apellidos"
+          ]
+        }
+      ]
+    },
+    "widget_76": {
+      "uri": "widgets/common/button/",
+      "version": "1.14.0",
+      "label": "Botón",
+      "config": {
+        "functionConfig": {
+          "text": "",
+          "toolTip": "",
+          "linkParam": {},
+          "icon": {
+            "data": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 16 16\"><path fill=\"#000\" fill-rule=\"evenodd\" d=\"M13 6.133c0 .598-.28 1.46-.825 2.51-.53 1.02-1.247 2.102-1.981 3.102A45.718 45.718 0 0 1 8 14.492a48.01 48.01 0 0 1-2.194-2.747c-.734-1-1.451-2.081-1.98-3.102C3.28 7.593 3 6.731 3 6.133 3 3.277 5.26 1 8 1s5 2.277 5 5.133Zm1 0c0 2.685-3.768 7.311-5.332 9.115C8.258 15.722 8 16 8 16s-.258-.279-.668-.752C5.768 13.444 2 8.819 2 6.133 2 2.746 4.686 0 8 0s6 2.746 6 6.133ZM10 5.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm1 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z\" clip-rule=\"evenodd\"></path></svg>",
+              "properties": {
+                "filename": "Anclar",
+                "originalName": "outlined/application/pin.svg",
+                "path": [
+                  "general",
+                  "mapPin"
+                ],
+                "isUploaded": false,
+                "inlineSvg": true
+              }
+            },
+            "position": "LEFT"
+          },
+          "textExpression": null
+        },
+        "styleConfig": {
+          "name": "Default",
+          "themeStyle": {},
+          "customStyle": {
+            "regular": {
+              "iconProps": {
+                "color": "#050505"
+              }
+            },
+            "hover": {
+              "iconProps": {
+                "color": "#050505"
+              }
+            },
+            "clicked": {}
+          }
+        }
+      },
+      "id": "widget_76",
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+          "mainDataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+          "rootDataSourceId": "dataSource_1"
+        }
+      ],
+      "useDataSourcesEnabled": true
+    },
+    "widget_78": {
+      "uri": "widgets/common/list/",
+      "version": "1.14.0",
+      "label": "Lista 2",
+      "config": {
+        "maxItems": 100,
+        "space": 10,
+        "verticalSpace": 20,
+        "horizontalSpace": 25,
+        "itemsPerPage": 10,
+        "isItemStyleConfirm": true,
+        "isInitialed": true,
+        "pageStyle": "SCROLL",
+        "itemStyle": "STYLE2",
+        "hoverType": "HOVER0",
+        "selectedStyle": "STYLE0",
+        "differentOddEven": false,
+        "scrollBarOpen": true,
+        "direction": "VERTICAL",
+        "layoutType": "GRID",
+        "alignType": "CENTER",
+        "scrollStep": 2,
+        "cardConfigs": {
+          "DEFAULT": {
+            "cardSize": {
+              "LARGE": {
+                "width": "33.3%",
+                "height": "222"
+              }
+            },
+            "enable": true,
+            "backgroundStyle": {
+              "border": {
+                "type": "double",
+                "color": "var(--light-200)",
+                "width": "1px"
+              }
+            },
+            "listLayout": "Custom"
+          },
+          "HOVER": {
+            "cardSize": {
+              "LARGE": {
+                "width": "33.3%",
+                "height": "222"
+              }
+            },
+            "enable": false,
+            "backgroundStyle": {
+              "border": {
+                "type": "solid",
+                "color": "var(--light-400)",
+                "width": "1px"
+              }
+            },
+            "listLayout": "Auto"
+          },
+          "SELECTED": {
+            "cardSize": {
+              "LARGE": {
+                "width": "33.3%",
+                "height": "222"
+              }
+            },
+            "backgroundStyle": {
+              "border": {
+                "type": "solid",
+                "color": "#000000",
+                "width": "1px"
+              }
+            },
+            "selectionMode": "SINGLE",
+            "listLayout": "Auto"
+          }
+        },
+        "style": {
+          "id": "default"
+        },
+        "isCheckEmptyTemplate": false,
+        "searchFields": [
+          "t_tulo",
+          "autor"
+        ],
+        "filters": null,
+        "isShowAutoRefresh": false,
+        "gridAlignment": "center",
+        "searchOpen": true,
+        "navigatorOpen": true,
+        "sorts": [],
+        "filter": {
+          "logicalOperator": "AND",
+          "parts": [
+            {
+              "type": "SINGLE",
+              "jimuFieldName": "CreationDate",
+              "operator": "DATE_OPERATOR_IS_BETWEEN",
+              "valueOptions": {
+                "isValid": true,
+                "sourceType": "USER_INPUT",
+                "inputEditor": "DOUBLE_DATE_PICKER",
+                "value": null
+              },
+              "displayType": "USE_ASK_FOR_VALUE",
+              "askForValueOptions": {
+                "label": "Fecha de creación",
+                "display": "BLOCK",
+                "hint": "",
+                "cascade": null
+              },
+              "displayLabel": null,
+              "caseSensitive": false
+            }
+          ],
+          "sql": "",
+          "displaySQL": "(CreationDate is between ? and ?)"
+        },
+        "sortOpen": false,
+        "filterOpen": true,
+        "showRecordCount": true
+      },
+      "id": "widget_78",
+      "useDataSourcesEnabled": true,
+      "layouts": {
+        "DEFAULT": {
+          "LARGE": "layout_20"
+        }
+      },
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_2-0",
+          "mainDataSourceId": "dataSource_2-0",
+          "rootDataSourceId": "dataSource_2",
+          "fields": [
+            "CreationDate",
+            "t_tulo",
+            "autor"
+          ]
+        }
+      ],
+      "style": {
+        "background": {
+          "color": "#ffffff",
+          "fillType": "fill",
+          "image": {
+            "url": ""
+          }
+        },
+        "border": {
+          "type": "solid",
+          "color": "#000000",
+          "width": "2px"
+        }
+      }
+    },
+    "widget_79": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 29",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "cropParam": {
+              "svgViewBox": "0 0 16 16",
+              "svgPath": "M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0Z",
+              "cropShape": "circle"
+            }
+          },
+          "dynamicUrlType": "ATTACHMENT",
+          "imgSourceType": "BYDYNAMICURL",
+          "srcExpression": null,
+          "imageFillMode": "FILL",
+          "altTextWithAttachmentName": null,
+          "toolTipWithAttachmentName": null,
+          "isSelectedFromRepeatedDataSourceContext": true,
+          "useDataSourceForMainDataAndViewSelector": {
+            "dataSourceId": "dataSource_2-0",
+            "mainDataSourceId": "dataSource_2-0",
+            "rootDataSourceId": "dataSource_2"
+          }
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_79",
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_2-0",
+          "mainDataSourceId": "dataSource_2-0",
+          "rootDataSourceId": "dataSource_2"
+        }
+      ],
+      "useDataSourcesEnabled": true
+    },
+    "widget_81": {
+      "uri": "widgets/common/button/",
+      "version": "1.14.0",
+      "label": "Botón 2",
+      "config": {
+        "functionConfig": {
+          "text": "",
+          "toolTip": "",
+          "linkParam": {
+            "linkType": "WEB_ADDRESS",
+            "openType": "_blank",
+            "value": "",
+            "expression": {
+              "name": "{URL}",
+              "parts": [
+                {
+                  "type": "FIELD",
+                  "exp": "{URL}",
+                  "dataSourceId": "dataSource_2-0-selection",
+                  "jimuFieldName": "url",
+                  "isFromRepeatedDataSourceContext": false
+                }
+              ]
+            }
+          },
+          "icon": {
+            "data": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 16 16\"><path fill=\"#000\" d=\"m1.373 8 2.07-2.071.83.828L2.2 8.828a3.515 3.515 0 0 0 4.97 4.971l2.072-2.071.828.828L8 14.627A4.686 4.686 0 1 1 1.373 8ZM13.799 7.172l-2.071 2.07.828.83L14.627 8A4.686 4.686 0 1 0 8 1.373l-2.071 2.07.828.83L8.828 2.2a3.515 3.515 0 0 1 4.971 4.97Z\"></path><path fill=\"#000\" d=\"M5.515 9.657a.586.586 0 0 0 .828.828l4.142-4.142a.586.586 0 0 0-.828-.828L5.515 9.657Z\"></path></svg>",
+              "properties": {
+                "filename": "Vínculo",
+                "originalName": "outlined/data/link-tilted.svg",
+                "path": [
+                  "general",
+                  "link"
+                ],
+                "isUploaded": false,
+                "inlineSvg": true
+              }
+            },
+            "position": "LEFT"
+          },
+          "textExpression": {
+            "name": "Experiencia",
+            "parts": [
+              {
+                "type": "STRING",
+                "exp": "\"Experiencia\""
+              }
+            ]
+          }
+        },
+        "styleConfig": {
+          "name": "Default",
+          "customStyle": {
+            "regular": {
+              "background": {
+                "color": "#0f152f",
+                "fillType": "fill"
+              },
+              "border": {
+                "type": "solid",
+                "color": "#076fe5",
+                "width": "0px"
+              },
+              "text": {
+                "color": "#fff",
+                "size": "14px"
+              },
+              "borderRadius": {
+                "unit": "px",
+                "number": [
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              "iconProps": {
+                "color": "#fff",
+                "size": 14
+              }
+            },
+            "hover": {
+              "background": {
+                "color": "#005eca",
+                "fillType": "fill"
+              },
+              "border": {
+                "type": "solid",
+                "width": "0px"
+              },
+              "text": {
+                "size": "14px"
+              },
+              "borderRadius": {
+                "unit": "px",
+                "number": [
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              "iconProps": {
+                "color": "#050505",
+                "size": 14
+              }
+            },
+            "clicked": {}
+          },
+          "useCustom": true
+        }
+      },
+      "id": "widget_81",
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_2-0",
+          "mainDataSourceId": "dataSource_2-0",
+          "rootDataSourceId": "dataSource_2",
+          "fields": [
+            "url"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_2-0",
+          "mainDataSourceId": "dataSource_2-0",
+          "rootDataSourceId": "dataSource_2"
+        }
+      ],
+      "useDataSourcesEnabled": true
+    },
+    "widget_82": {
+      "uri": "widgets/common/text/",
+      "version": "1.14.0",
+      "label": "Texto 8",
+      "config": {
+        "text": "<p style=\"text-align: center;\"><strong style=\"color: var(--dark-800); font-size: 16px;\"><exp data-uniqueid=\"63a1a40f_51ba_c55b_99b9_4be2c6ede813\" data-dsid=\"dataSource_2-0\" data-expression=\"%7B%22name%22%3A%22%7BT%C3%ADtulo%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BT%C3%ADtulo%7D%22%2C%22dataSourceId%22%3A%22dataSource_2-0%22%2C%22jimuFieldName%22%3A%22t_tulo%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Título}﻿</span>﻿</exp> </strong></p><p style=\"text-align: center;\"><span style=\"color: var(--dark-800); font-size: 12px;\">﻿</span><span style=\"font-size: 12px;\"><exp data-uniqueid=\"d6a76e71_70ee_f2dd_5549_2c15ed7f0603\" data-dsid=\"dataSource_2-0\" data-expression=\"%7B%22name%22%3A%22%7BAutor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BAutor%7D%22%2C%22dataSourceId%22%3A%22dataSource_2-0%22%2C%22jimuFieldName%22%3A%22autor%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿{Autor}﻿﻿</span>﻿</exp> </span></p>",
+        "placeholder": "<p><span style=\"font-size: 16px;color: var(--dark-800);\">Haga doble clic para editar el texto</span></p>",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true
+        }
+      },
+      "id": "widget_82",
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_2-0",
+          "mainDataSourceId": "dataSource_2-0",
+          "rootDataSourceId": "dataSource_2",
+          "fields": [
+            "t_tulo",
+            "autor"
+          ]
+        }
+      ],
+      "useDataSourcesEnabled": true
+    },
+    "widget_89": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 30",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_1/1707849827012.png",
+            "originalUrl": "${appResourceUrl}/images/widget_1/1707849827012.png",
+            "fileName": "1707849827012.png",
+            "originalName": "Experto_Banner.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707849827012",
+            "isUseCompress": false,
+            "originalWidth": 2023,
+            "originalHeight": 1137
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_89"
+    },
+    "widget_90": {
+      "uri": "widgets/layout/sidebar/",
+      "version": "1.14.0",
+      "label": "Barra lateral 6",
+      "config": {
+        "direction": "HORIZONTAL",
+        "collapseSide": "SECOND",
+        "overlay": true,
+        "size": "300px",
+        "divider": {
+          "visible": true,
+          "lineStyle": {
+            "type": "solid",
+            "color": "var(--light-500)",
+            "width": "0px"
+          }
+        },
+        "resizable": false,
+        "toggleBtn": {
+          "visible": true,
+          "iconSource": 0,
+          "icon": "RIGHT",
+          "offsetX": -30,
+          "offsetY": 0,
+          "position": "CENTER",
+          "iconSize": 25,
+          "width": 30,
+          "height": 60,
+          "border": {
+            "type": "solid",
+            "color": "var(--light-500)",
+            "width": "0px"
+          },
+          "color": {
+            "normal": {
+              "icon": {
+                "useTheme": false,
+                "color": "#ffffff"
+              },
+              "bg": {
+                "useTheme": false,
+                "color": "#74deff"
+              }
+            },
+            "hover": {
+              "bg": {
+                "useTheme": true,
+                "color": "var(--light)"
+              }
+            }
+          },
+          "expandStyle": {
+            "style": {
+              "borderRadius": "4px 0 0 4px"
+            }
+          },
+          "collapseStyle": {
+            "style": {
+              "borderRadius": "4px 0 0 4px"
+            }
+          },
+          "template": "rect"
+        },
+        "defaultState": 0
+      },
+      "id": "widget_90",
+      "layouts": {
+        "FIRST": {
+          "LARGE": "layout_21"
+        },
+        "SECOND": {
+          "LARGE": "layout_22"
+        }
+      },
+      "style": {
+        "background": {
+          "color": "#ffffff",
+          "fillType": "fill",
+          "image": {
+            "url": ""
+          }
+        }
+      }
+    },
+    "widget_91": {
+      "uri": "widgets/survey123/",
+      "version": "1.14.0",
+      "label": "Encuesta",
+      "config": {
+        "surveyItemId": "71f1a073d29c48148b66132080cb204f",
+        "portalUrl": "",
+        "embeds": [
+          "fullScreen",
+          "onSubmitted"
+        ],
+        "hides": [
+          "navbar",
+          "header",
+          "description",
+          "footer",
+          "theme"
+        ],
+        "mode": "new",
+        "selectedSurvey": {
+          "id": "71f1a073d29c48148b66132080cb204f",
+          "owner": "alejandro.pequeno.sspp",
+          "title": "Proyectos SDK ExB Experto",
+          "created": 1712246239000,
+          "tags": [
+            "Experto"
+          ],
+          "thumbnail": "https://sspp-esri-spain.maps.arcgis.com/sharing/rest/content/items/71f1a073d29c48148b66132080cb204f/info/thumbnail/image02.png?token=3NKHt6i2urmWtqOuugvr9b9iPfU2b_dSW0Pii-v0SpxyZQtz_IEO6tVzUEZs6N1fYQGj7v0IwtqrEFeNUU4yFAMkLIx4Vec8443FWKSixJVWwUTsoJiIbdqV_1xAr1aPpLTgI8ztYN0_hfxEzvlTqlRJInxVL6SuGHUZh_4Z2GAxRFfxfAmaJH4Fz-_7XOXHPWixuvb29T69ff1i8o7J1szp958yG3DlUqfK4rcFWlc.",
+          "snippet": "Proyectos Experto en Desarrollo GIS",
+          "formItemInfo": {
+            "typeKeywords": [
+              "Form",
+              "Survey123",
+              "Survey123 Hub",
+              "xForm"
+            ],
+            "id": "71f1a073d29c48148b66132080cb204f",
+            "owner": "alejandro.pequeno.sspp",
+            "created": 1712246239000,
+            "isOrgItem": true,
+            "modified": 1712251155000,
+            "guid": null,
+            "name": "71f1a073d29c48148b66132080cb204f.zip",
+            "title": "Proyectos SDK ExB Experto",
+            "type": "Form",
+            "description": null,
+            "tags": [
+              "Experto"
+            ],
+            "snippet": "Proyectos Experto en Desarrollo GIS",
+            "thumbnail": "thumbnail/image02.png",
+            "documentation": null,
+            "extent": [],
+            "categories": [],
+            "spatialReference": null,
+            "accessInformation": null,
+            "classification": null,
+            "licenseInfo": null,
+            "culture": "es",
+            "properties": {
+              "versionInfo": {
+                "created": {
+                  "build": "3.19.230",
+                  "timestamp": 1712246252523,
+                  "env": "prod"
+                },
+                "saved": {
+                  "build": "3.19.230",
+                  "timestamp": 1712250760763,
+                  "env": "prod"
+                },
+                "published": {
+                  "build": "3.19.230",
+                  "timestamp": 1712250759209,
+                  "env": "prod"
+                }
+              },
+              "websiteVersion": "3.19",
+              "isVersionLocked": true
+            },
+            "advancedSettings": null,
+            "url": null,
+            "proxyFilter": null,
+            "access": "public",
+            "size": -1,
+            "subInfo": 0,
+            "appCategories": [],
+            "industries": [],
+            "languages": [],
+            "largeThumbnail": null,
+            "banner": null,
+            "screenshots": [],
+            "listed": false,
+            "ownerFolder": "aac1d2ed14604c338167d1312bbc0532",
+            "protected": false,
+            "numComments": 0,
+            "numRatings": 0,
+            "avgRating": 0,
+            "numViews": 4,
+            "scoreCompleteness": 41,
+            "groupDesignations": null,
+            "token1ExpirationDate": -1,
+            "token2ExpirationDate": -1,
+            "contentOrigin": "self",
+            "lastViewed": 1712250000000
+          },
+          "form": {
+            "layerName": "survey",
+            "portalUrl": "https://www.arcgis.com",
+            "questions": [],
+            "rules": [],
+            "version": "3.18",
+            "themes": [
+              {
+                "id": null,
+                "name": "theme-color1",
+                "isEnabled": true,
+                "header": {
+                  "backgroundColor": "#31872E",
+                  "textColor": "#ffffff"
+                },
+                "form": {
+                  "backgroundColor": "#ffffff",
+                  "backgroundOpacity": 1,
+                  "textColor": "#505050",
+                  "primaryColor": "#31872E",
+                  "primaryTextColor": "#ffffff",
+                  "inputTextColor": "#505050",
+                  "inputBackgroundColor": "#ffffff"
+                },
+                "webpage": {
+                  "backgroundColor": "#B7DCC7"
+                }
+              }
+            ],
+            "locales": [
+              {
+                "code": "en-us",
+                "label": "English-US",
+                "isDefault": true
+              }
+            ],
+            "settings": {
+              "openStatusInfo": {
+                "status": "open",
+                "schedule": {
+                  "start": null,
+                  "end": null
+                },
+                "closedStatusContent": ""
+              },
+              "thankYouScreenContent": "",
+              "recordStartEndTime": {
+                "isEnabled": false,
+                "fieldInfos": []
+              },
+              "notificationsInfo": {},
+              "isVersionLocked": true,
+              "multiSubmissionInfo": {
+                "autoReload": -1,
+                "maxAllowed": 0,
+                "showSubmitAnotherTip": false,
+                "redirectUrl": ""
+              },
+              "draftInfo": {
+                "isEnabled": false
+              },
+              "captcha": {
+                "isEnabled": false,
+                "content": ""
+              }
+            },
+            "submit": {},
+            "header": {
+              "isVisible": true,
+              "content": ""
+            },
+            "subHeader": {
+              "isVisible": true,
+              "content": ""
+            },
+            "footer": {
+              "isVisible": true,
+              "content": ""
+            }
+          },
+          "report": {
+            "templateItems": []
+          },
+          "featureService": {
+            "source": {
+              "isNonHostedFeatureService": false,
+              "itemId": "",
+              "url": "",
+              "isView": false,
+              "isRelatedToFormItem": false
+            },
+            "fieldworker": {
+              "isView": true,
+              "isNonHostedFeatureService": false,
+              "itemId": "",
+              "url": "",
+              "isRelatedToFormItem": false
+            },
+            "stakeholder": {
+              "isView": true,
+              "isNonHostedFeatureService": false,
+              "itemId": "",
+              "url": "",
+              "isRelatedToFormItem": false
+            }
+          },
+          "value": "71f1a073d29c48148b66132080cb204f",
+          "label": "Proyectos SDK ExB Experto"
+        }
+      },
+      "id": "widget_91"
+    },
+    "widget_92": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 31",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_1/1707849827012.png",
+            "originalUrl": "${appResourceUrl}/images/widget_1/1707849827012.png",
+            "fileName": "1707849827012.png",
+            "originalName": "Experto_Banner.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707849827012",
+            "isUseCompress": false,
+            "originalWidth": 2023,
+            "originalHeight": 1137
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_92"
+    },
+    "widget_93": {
+      "uri": "widgets/layout/grid/",
+      "version": "1.14.0",
+      "label": "Cuadrícula",
+      "config": {},
+      "id": "widget_93",
+      "layouts": {
+        "DEFAULT": {
+          "LARGE": "layout_26"
+        }
+      },
+      "style": {
+        "background": {
+          "color": "#ffffff",
+          "fillType": "fill",
+          "image": {
+            "url": ""
+          }
+        },
+        "border": {
+          "type": "solid",
+          "color": "var(--dark)",
+          "width": "2px"
+        }
+      }
+    },
+    "widget_95": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 33",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_6/1707852139635.png",
+            "originalUrl": "${appResourceUrl}/images/widget_6/1707852139635.png",
+            "fileName": "1707852139635.png",
+            "originalName": "esquina_img_experto.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707852139635",
+            "isUseCompress": false,
+            "originalWidth": 417,
+            "originalHeight": 461
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_95"
+    },
+    "widget_96": {
+      "uri": "widgets/layout/sidebar/",
+      "version": "1.14.0",
+      "label": "Barra lateral 7",
+      "config": {
+        "direction": "HORIZONTAL",
+        "collapseSide": "SECOND",
+        "overlay": true,
+        "size": "300px",
+        "divider": {
+          "visible": true,
+          "lineStyle": {
+            "type": "solid",
+            "color": "var(--light-500)",
+            "width": "0px"
+          }
+        },
+        "resizable": false,
+        "toggleBtn": {
+          "visible": true,
+          "iconSource": 0,
+          "icon": "RIGHT",
+          "offsetX": -30,
+          "offsetY": 0,
+          "position": "CENTER",
+          "iconSize": 25,
+          "width": 30,
+          "height": 60,
+          "border": {
+            "type": "solid",
+            "color": "var(--light-500)",
+            "width": "1px"
+          },
+          "color": {
+            "normal": {
+              "icon": {
+                "useTheme": false,
+                "color": "#ffffff"
+              },
+              "bg": {
+                "useTheme": false,
+                "color": "#74deff"
+              }
+            },
+            "hover": {
+              "bg": {
+                "useTheme": true,
+                "color": "var(--light)"
+              }
+            }
+          },
+          "expandStyle": {
+            "style": {
+              "borderRadius": "4px 0 0 4px"
+            }
+          },
+          "collapseStyle": {
+            "style": {
+              "borderRadius": "4px 0 0 4px"
+            }
+          },
+          "template": "rect"
+        },
+        "defaultState": 0,
+        "secondPanelStyle": {
+          "background": {
+            "color": "#ffffff",
+            "fillType": "fill",
+            "image": {
+              "url": ""
+            }
+          }
+        }
+      },
+      "id": "widget_96",
+      "layouts": {
+        "FIRST": {
+          "LARGE": "layout_24"
+        },
+        "SECOND": {
+          "LARGE": "layout_25"
+        }
+      },
+      "style": {
+        "background": {
+          "color": "#ffffff",
+          "fillType": "fill",
+          "image": {
+            "url": ""
+          }
+        }
+      }
+    },
+    "widget_97": {
+      "uri": "widgets/common/image/",
+      "version": "1.14.0",
+      "label": "Imagen 34",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_6/1707852139635.png",
+            "originalUrl": "${appResourceUrl}/images/widget_6/1707852139635.png",
+            "fileName": "1707852139635.png",
+            "originalName": "esquina_img_experto.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707852139635",
+            "isUseCompress": false,
+            "originalWidth": 417,
+            "originalHeight": 461
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_97"
+    },
+    "widget_99": {
+      "uri": "widgets/common/text/",
+      "version": "1.14.0",
+      "label": "Text 9",
+      "config": {
+        "text": "<p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><span style=\"color: rgb(255, 255, 255); font-size: 20px;\">Alumnos <exp data-uniqueid=\"a69c95f4_5b0f_1507_401c_1968dc4d6209\" data-dsid=\"dataSource_1-18ea9b02dc9-layer-137\" data-expression=\"%7B%22name%22%3A%22COUNT(%7BObjectID%7D)%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FUNCTION%22%2C%22exp%22%3A%22COUNT%22%7D%2C%7B%22type%22%3A%22OPERATOR%22%2C%22exp%22%3A%22(%22%7D%2C%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BObjectID%7D%22%2C%22dataSourceId%22%3A%22dataSource_1-18ea9b02dc9-layer-137%22%2C%22jimuFieldName%22%3A%22objectid%22%7D%2C%7B%22type%22%3A%22OPERATOR%22%2C%22exp%22%3A%22)%22%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿COUNT({ObjectID})﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp></span><span style=\"font-size: 16px;\"> </span></p>",
+        "placeholder": "Double click to edit text",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true
+        }
+      },
+      "id": "widget_99",
+      "style": {
+        "background": {
+          "color": "#ffffff",
+          "fillType": "fill",
+          "image": {
+            "url": "${appResourceUrl}/images/widget_1/1707849827012.png",
+            "originalUrl": "${appResourceUrl}/images/widget_1/1707849827012.png",
+            "fileName": "1707849827012.png",
+            "originalName": "Experto_Banner.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1707849827012",
+            "isUseCompress": false,
+            "originalWidth": 2023,
+            "originalHeight": 1137
+          }
+        }
+      },
+      "useDataSourcesEnabled": true,
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+          "mainDataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "objectid"
+          ]
+        }
+      ]
+    },
+    "widget_100": {
+      "uri": "widgets/common/chart/",
+      "version": "1.14.0",
+      "label": "Chart",
+      "config": {
+        "tools": {
+          "cursorEnable": true
+        },
+        "template": "smooth-area",
+        "webChart": {
+          "version": "7.3.1",
+          "id": "smooth-area",
+          "type": "chart",
+          "dataSource": {
+            "query": {
+              "groupByFieldsForStatistics": [
+                "CreationDate"
+              ],
+              "outStatistics": [
+                {
+                  "statisticType": "count",
+                  "onStatisticField": "objectid",
+                  "outStatisticFieldName": "objectid_count"
+                }
+              ],
+              "orderByFields": [
+                "CreationDate ASC"
+              ]
+            }
+          },
+          "sortLabelsBy": "originalValue",
+          "rotated": false,
+          "series": [
+            {
+              "type": "lineSeries",
+              "id": "objectid",
+              "name": "Proyectos",
+              "x": "CreationDate",
+              "y": "objectid_count",
+              "colorType": "singleColor",
+              "stackedType": "sideBySide",
+              "lineSymbol": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": "var(--info-200)",
+                "width": 2
+              },
+              "dataLabels": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-600)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 10,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "top"
+                }
+              },
+              "rotated": false,
+              "lineSmoothed": true,
+              "showArea": true,
+              "markerVisible": true,
+              "markerSymbol": {
+                "type": "esriSMS",
+                "style": "esriSMSCircle",
+                "color": "var(--info-200)",
+                "size": 6,
+                "outline": {
+                  "type": "esriSLS",
+                  "style": "esriSLSSolid",
+                  "color": "var(--light-900)",
+                  "width": 0
+                }
+              },
+              "dataTooltipVisible": true,
+              "timeIntervalSize": 1,
+              "timeIntervalUnits": "esriTimeUnitsDays",
+              "timeAggregationType": "equalIntervalsFromStartTime",
+              "trimIncompleteTimeInterval": false,
+              "nullPolicy": "zero"
+            }
+          ],
+          "axes": [
+            {
+              "type": "chartAxis",
+              "visible": true,
+              "isLogarithmic": false,
+              "title": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-800)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 14,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "middle",
+                  "text": "Fecha"
+                }
+              },
+              "labels": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-500)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 14,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "middle"
+                }
+              },
+              "valueFormat": {
+                "type": "date",
+                "intlOptions": {}
+              },
+              "lineSymbol": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": "var(--light-800)",
+                "width": 1
+              },
+              "grid": {
+                "type": "esriSLS",
+                "style": "esriSLSDash",
+                "color": "var(--light-300)",
+                "width": 0
+              }
+            },
+            {
+              "type": "chartAxis",
+              "visible": true,
+              "isLogarithmic": false,
+              "title": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-800)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 14,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "middle",
+                  "text": "Número de aplicaciones"
+                }
+              },
+              "labels": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-500)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 14,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "middle"
+                }
+              },
+              "valueFormat": {
+                "type": "number",
+                "intlOptions": {
+                  "style": "decimal",
+                  "useGrouping": true,
+                  "minimumFractionDigits": 0,
+                  "maximumFractionDigits": 0
+                }
+              },
+              "lineSymbol": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": "var(--light-800)",
+                "width": 1
+              },
+              "grid": {
+                "type": "esriSLS",
+                "style": "esriSLSDash",
+                "color": "var(--light-300)",
+                "width": 0
+              }
+            }
+          ],
+          "background": "#ffffff",
+          "title": {
+            "type": "chartText",
+            "visible": true,
+            "content": {
+              "type": "esriTS",
+              "color": "var(--black)",
+              "font": {
+                "family": "Avenir Next",
+                "size": 24,
+                "style": "normal",
+                "weight": "normal",
+                "decoration": "none"
+              },
+              "horizontalAlignment": "center",
+              "text": ""
+            }
+          },
+          "footer": {
+            "type": "chartText",
+            "visible": true,
+            "content": {
+              "type": "esriTS",
+              "color": "var(--dark-800)",
+              "font": {
+                "family": "Avenir Next",
+                "size": 14,
+                "style": "normal",
+                "weight": "normal",
+                "decoration": "none"
+              },
+              "horizontalAlignment": "center",
+              "text": ""
+            }
+          },
+          "legend": {
+            "type": "chartLegend",
+            "visible": false,
+            "title": {
+              "type": "chartText",
+              "visible": true,
+              "content": {
+                "type": "esriTS",
+                "color": "var(--dark-800)",
+                "font": {
+                  "family": "Avenir Next",
+                  "size": 20,
+                  "style": "normal",
+                  "weight": "normal",
+                  "decoration": "none"
+                },
+                "horizontalAlignment": "center",
+                "text": ""
+              }
+            },
+            "body": {
+              "type": "esriTS",
+              "color": "var(--dark-800)",
+              "font": {
+                "family": "Avenir Next",
+                "size": 14,
+                "style": "normal",
+                "weight": "normal",
+                "decoration": "none"
+              },
+              "horizontalAlignment": "center",
+              "text": ""
+            },
+            "position": "right"
+          }
+        }
+      },
+      "id": "widget_100",
+      "outputDataSources": [
+        "widget_100_ouput"
+      ],
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_2-0",
+          "mainDataSourceId": "dataSource_2-0",
+          "rootDataSourceId": "dataSource_2",
+          "fields": [
+            "CreationDate",
+            "objectid"
+          ]
+        }
+      ],
+      "enableDataAction": true
+    }
+  },
+  "widgetsManifest": {},
+  "views": {},
+  "sections": {},
+  "dialogs": {},
+  "dataSources": {
+    "dataSource_1": {
+      "id": "dataSource_1",
+      "type": "WEB_SCENE",
+      "sourceLabel": "Escena Experto Presentación Alumnos",
+      "itemId": "bd1ae98fb2c44edd83972c3b1873cc9c",
+      "portalUrl": "https://sspp-esri-spain.maps.arcgis.com",
+      "childDataSourceJsons": {
+        "18ea9b02dc9-layer-137": {
+          "id": "dataSource_1-18ea9b02dc9-layer-137",
+          "sourceLabel": "Alumnos Experto en Desarrollo GIS",
+          "type": "FEATURE_LAYER",
+          "url": "https://services.arcgis.com/oSryZQrvtpGJ3f3s/arcgis/rest/services/survey123_51ffd03e315042e3a0feb830a2f521c5_stakeholder/FeatureServer/0",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "dfc7c774f37c4066ab23eaa2450c4416",
+          "geometryType": "esriGeometryPoint",
+          "disableExport": true,
+          "query": {
+            "id": "default",
+            "label": "Alumnos Experto en Desarrollo GIS",
+            "orderBy": [
+              {
+                "jimuFieldName": "CreationDate",
+                "order": "ASC"
+              }
+            ]
+          }
+        }
+      },
+      "isHidden": false
+    },
+    "dataSource_2": {
+      "id": "dataSource_2",
+      "type": "FEATURE_SERVICE",
+      "sourceLabel": "Proyectos SDK ExB Experto_results",
+      "url": "https://services.arcgis.com/oSryZQrvtpGJ3f3s/arcgis/rest/services/survey123_71f1a073d29c48148b66132080cb204f_results/FeatureServer",
+      "itemId": "0edcf9d801b844b483e8d33e49769fde",
+      "portalUrl": "https://sspp-esri-spain.maps.arcgis.com",
+      "childDataSourceJsons": {
+        "0": {
+          "id": "dataSource_2-0",
+          "type": "FEATURE_LAYER",
+          "url": "https://services.arcgis.com/oSryZQrvtpGJ3f3s/arcgis/rest/services/survey123_71f1a073d29c48148b66132080cb204f_results/FeatureServer/0",
+          "layerId": "0",
+          "geometryType": "esriGeometryPoint",
+          "sourceLabel": "survey",
+          "portalUrl": "https://sspp-esri-spain.maps.arcgis.com",
+          "itemId": "0edcf9d801b844b483e8d33e49769fde",
+          "query": {
+            "id": "default",
+            "label": "survey",
+            "orderBy": [
+              {
+                "jimuFieldName": "CreationDate",
+                "order": "DESC"
+              }
+            ],
+            "refreshInterval": 300
+          }
+        }
+      },
+      "isHidden": false
+    },
+    "widget_100_ouput": {
+      "id": "widget_100_ouput",
+      "type": "FEATURE_LAYER",
+      "label": "Chart statistics",
+      "originDataSources": [
+        {
+          "dataSourceId": "dataSource_2-0",
+          "mainDataSourceId": "dataSource_2-0",
+          "rootDataSourceId": "dataSource_2"
+        }
+      ],
+      "isOutputFromWidget": true,
+      "isDataInDataSourceInstance": true,
+      "schema": {
+        "idField": "objectid",
+        "label": "Chart statistics",
+        "fields": {
+          "objectid": {
+            "jimuName": "objectid",
+            "alias": "OBJECTID",
+            "type": "NUMBER",
+            "name": "objectid"
+          },
+          "CreationDate": {
+            "jimuName": "CreationDate",
+            "name": "CreationDate",
+            "type": "DATE",
+            "esriType": "esriFieldTypeDate",
+            "alias": "CreationDate",
+            "format": null,
+            "originFields": [
+              "CreationDate"
+            ]
+          },
+          "objectid_count": {
+            "jimuName": "objectid_count",
+            "name": "objectid_count",
+            "type": "NUMBER",
+            "esriType": "esriFieldTypeOID",
+            "alias": "Count of ObjectID",
+            "format": {
+              "digitSeparator": false,
+              "places": 0
+            },
+            "originFields": [
+              "objectid"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "messageConfigs": {
+    "messageConfig_1": {
+      "id": "messageConfig_1",
+      "widgetId": "widget_73",
+      "messageType": "DATA_RECORDS_SELECTION_CHANGE",
+      "actions": [
+        {
+          "actionId": "widget_71-flash-1707870874973",
+          "widgetId": "widget_71",
+          "messageWidgetId": "widget_73",
+          "actionName": "flash",
+          "description": null,
+          "config": {
+            "messageUseDataSource": {
+              "dataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+              "mainDataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+              "rootDataSourceId": "dataSource_1"
+            },
+            "actionUseDataSource": {
+              "dataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+              "mainDataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+              "rootDataSourceId": "dataSource_1"
+            },
+            "sqlExprObj": null,
+            "enabledDataRelationShip": true
+          },
+          "version": "1.13.0",
+          "useDataSources": [
+            {
+              "dataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+              "mainDataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+              "rootDataSourceId": "dataSource_1"
+            },
+            {
+              "dataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+              "mainDataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+              "rootDataSourceId": "dataSource_1",
+              "fields": []
+            }
+          ]
+        },
+        {
+          "actionId": "widget_71-panTo-1707870940261",
+          "widgetId": "widget_71",
+          "messageWidgetId": "widget_73",
+          "actionName": "panTo",
+          "description": null,
+          "config": {
+            "useDataSource": {
+              "dataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+              "mainDataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+              "rootDataSourceId": "dataSource_1"
+            },
+            "useDataSources": [
+              {
+                "dataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+                "mainDataSourceId": "dataSource_1-18ea9b02dc9-layer-137",
+                "rootDataSourceId": "dataSource_1"
+              }
+            ]
+          },
+          "version": "1.13.0",
+          "useDataSources": []
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "portalUrl": "https://sspp-esri-spain.maps.arcgis.com"
+  },
+  "sharedThemeVariables": {
+    "header": {},
+    "body": {},
+    "button": {},
+    "logo": {}
+  },
+  "originExbVersion": "1.14.0",
+  "pageStructure": [
+    {
+      "page_0": []
+    },
+    {
+      "page_4": []
+    },
+    {
+      "page_5": []
+    },
+    {
+      "page_6": []
+    },
+    {
+      "page_3": []
+    }
+  ],
+  "header": {
+    "layout": {
+      "LARGE": "layout_1"
+    },
+    "height": {
+      "LARGE": 75
+    },
+    "backgroundColor": "#0f152f"
+  },
+  "timestamp": 1712760857367,
+  "customTheme": {}
+}
